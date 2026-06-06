@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/s-yata/marisa-trie/"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/s-yata/marisa-trie.git"
+    version: "e54f296bb52d16693931c8b963744931ef1e37f7"
+    closest_version: "v0.2.6"
   }
-  version: "v0.2.6"
   last_upgrade_date { year: 2020 month: 7 day: 17 }
   license_type: RESTRICTED
 }
